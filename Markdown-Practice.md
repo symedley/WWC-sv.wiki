@@ -16,6 +16,26 @@
 > We're living the future so
 > the present is our past.
 
+### Checklist
+
+- [ ] item
+- [ ] item2
+
+👍 👎
+
+ :raising_hand: Questions?
+:smile_cat:
+:smirk_cat:
+:smiley_cat:
+:scream_cat:
+💬 
+👏 
+❓ ❔ 
+😕 😖 
+😁 😍 😻 😊 
+😆 🤣 
+
+
 Table Col 1 | Table Col 2
 ------------|--------------
 cell1 | cell2
